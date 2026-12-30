@@ -56,7 +56,7 @@ pgadmin4==6.16
 Pillow==9.5.0
 portalocker==2.8.2
 psutil==5.9.3
-psycopg2-binary==2.9.9
+psycopg2-binary==2.9.13
 pyasn1==0.6.0
 pycparser==2.22
 PyJWT==2.8.0
